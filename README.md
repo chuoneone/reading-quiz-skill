@@ -67,10 +67,10 @@ python scripts/build_page.py examples/會說話的路.json 輸出.html
 
 ## 授權
 
-© 2025 特教米克師。本作品採用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh_TW) 授權：
+© 2025 米克師。本作品採用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh_TW) 授權：
 
 - 歡迎非商業用途使用、轉載、改編
-- 請保留「特教米克師」署名並附上本專案連結
+- 請保留「米克師」署名並附上本專案連結
 - 改編後的作品請用相同授權分享
 
 產生的網頁頁尾會自動帶上這段授權說明，請勿移除。
